@@ -63,7 +63,7 @@ const CLUSTER_DATA = [
   { kota: "Jakarta Utara", area: "Kelapa Gading", cluster: "Villa Permata Gading", favorit: ["AquaCleanse", "NEO Filter"], harga: 600000 },
   { kota: "Jakarta Utara", area: "Muara Karang", cluster: "Muara Karang", favorit: ["NEO Filter", "EasyClean"], harga: 500000 },
   { kota: "Jakarta Utara", area: "Penjaringan", cluster: "TPI", favorit: ["NEO Filter", "EasyClean"], harga: 500000 },
-  { kota: "Jakarta Utara", area: "PIK 1", cluster: "Akasia Golf", favorit: ["EasyClean EC100"], harga: 500000 },
+  { kota: "Jakarta Utara", area: "PIK 1", cluster: "Akasia Golf", favorit: ["EasyClean"], harga: 500000 },
   { kota: "Jakarta Utara", area: "PIK 1", cluster: "Florence", favorit: ["AquaCleanse"], harga: 500000 },
   { kota: "Jakarta Utara", area: "PIK 1", cluster: "Golf Island Piano", favorit: ["AquaCleanse", "NEO Filter"], harga: 400000 },
   { kota: "Jakarta Utara", area: "PIK 1", cluster: "Katamaran Indah", favorit: ["AquaCleanse"], harga: 500000 },
